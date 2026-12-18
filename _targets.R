@@ -101,9 +101,6 @@ data_processing_targets <- tar_plan(
   multinom_data_all = prep_multinom_data_all(unique_animals),
   multinom_data_bats = prep_multinom_data_bats(multinom_data_all, roosting),
   multinom_data_rodents = prep_multinom_data_rodents(multinom_data_all),
-  # model_data_all = prep_model_data_all(coinf_df),
-  # model_data_bats = prep_model_data_bats(model_data_all, roosting),
-  # model_data_rodents = prep_model_data_rodents(model_data_all),
   
   # unique virus-animal combos and coinfection status
   pos_final = create_pos_final(pcr_pos),
@@ -198,10 +195,14 @@ analysis_targets <- tar_plan(
     observed_mat = M_rodents,
     test_summaries %>%
       dplyr::filter(host_order == "Rodentia")),
+  
+  # this one also has to be re-run every time or it throws an error
+  tar_target(model_list,
+             run_multinom_models(multinom_data_all, multinom_data_bats, 
+                                 multinom_data_rodents),
+             cue = tar_cue(mode = "always"))
+  
 
-  #model_list = run_models(model_data_all, model_data_bats, model_data_rodents)
-  model_list = run_multinom_models(multinom_data_all, multinom_data_bats, 
-                                   multinom_data_rodents)
   
 )
 ## Make plots-------------------------------------------------------------------
@@ -219,9 +220,9 @@ plot_targets <- tar_plan(
 
   # Figure 2 (2 panels)
   vir_group_network_panel = plot_vir_group_network_panel(g, g_bats, g_rodents,
-                                                     add_stars = F),
-  model_coefs_panel = plot_model_coefs_panel(model_list),
-  fig_2 = plot_fig_2(vir_group_network_panel, model_coefs_panel),
+                                                         add_stars = F),
+  multinom_coefs_panel = plot_multinom_coefs_panel(model_list),
+  fig_2 = plot_fig_2(vir_group_network_panel, multinom_coefs_panel),
 
   # Figure 3
   fig_3 = plot_vir_network(g_vir),
@@ -231,7 +232,7 @@ plot_targets <- tar_plan(
 
   # Figure S2
   fig_s2 = plot_map_pos(map_data_pos),
-  
+
   # Figure S3
   fig_s3 = plot_sim_coinf_panel(pcr_all, sims_bats, sims_rodents),
   
@@ -251,9 +252,9 @@ outputs_targets <- tar_plan(
   fig_2_png = ggsave("figures/fig_2.png", fig_2, height = 20, width = 18,
                      units = "cm", dpi = 600),
 
-  fig_3_tiff = ggsave("figures/fig_3.tiff", fig_3, height = 15, width = 18,
+  fig_3_tiff = ggsave("figures/fig_3.tiff", fig_3, height = 13, width = 18,
                       units = "cm", dpi = 600, compression = "lzw"),
-  fig_3_png = ggsave("figures/fig_3.png", fig_3, height = 15, width = 18,
+  fig_3_png = ggsave("figures/fig_3.png", fig_3, height = 13, width = 18,
                      units = "cm", dpi = 600),
   
   fig_s1_tiff = ggsave("figures/fig_s1.tiff", fig_s1, height = 4, width = 7, 
@@ -287,7 +288,7 @@ list(
   data_input_targets
   , data_processing_targets
   , analysis_targets
-  # , plot_targets
-  # , outputs_targets
+  , plot_targets
+  , outputs_targets
   # , report_targets
 )

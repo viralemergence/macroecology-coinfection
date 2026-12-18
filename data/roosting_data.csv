@@ -1,93 +1,229 @@
-scientific_name,cave_roosting,roosting_source
-Acerodon_celebensis,no,IUCN Red List
-Chaerephon_cf_pumilus,no,Willoughby et al. 2017
-Chaerephon_plicatus,yes,Willoughby et al. 2017
-Chaerephon_pumilus,no,Willoughby et al. 2017
-Chaerephon_sp,NA,NA
-Chiroptera,NA,NA
-Cynopterus_brachyotis,yes,Willoughby et al. 2017
-Cynopterus_horsfieldii,yes,IUCN Red List
-Cynopterus_sp,NA,NA
-Cynopterus_sphinx,yes,Willoughby et al. 2017
-Eidolon_helvum,no,Willoughby et al. 2017
-Eonycteris_spelaea,yes,Willoughby et al. 2017
-Epomophorus_gambianus,no,Willoughby et al. 2017
-Epomops_buettikoferi,no,IUCN Red List
-Epomops_franqueti,no,Willoughby et al. 2017
-Glauconycteris_poensis,no,IUCN Red List
-Glauconycteris_variegata,no,IUCN Red List
-Hipposideros_caffer,yes,Willoughby et al. 2017
-Hipposideros_cervinus,yes,IUCN Red List
-Hipposideros_cf_ruber,yes,Willoughby et al. 2017
-Hipposideros_commersoni,yes,Willoughby et al. 2017
-Hipposideros_curtus,yes,IUCN Red List
-Hipposideros_diadema,yes,Willoughby et al. 2017
-Hipposideros_fuliginosus,no,IUCN Red List
-Hipposideros_gigas,yes,IUCN Red List
-Hipposideros_jonesi,yes,IUCN Red List
-Hipposideros_larvatus_grandis_species_complex,yes,IUCN Red List
-Hipposideros_lekaguli,yes,IUCN Red List
-Hipposideros_ruber,yes,Willoughby et al. 2017
-Hipposideros_sp,NA,NA
-Kerivoula_hardwickii,yes,IUCN Red List
-Kerivoula_pellucida,no,IUCN Red List
-Lissonycteris_angolensis,yes,IUCN Red List
-Megaderma_lyra,yes,Willoughby et al. 2017
-Megaderma_sp,NA,NA
-Megaerops_ecaudatus,no,IUCN Red List
-Megaloglossus_woermanni,no,IUCN Red List
-Micropteropus_pusillus,no,Willoughby et al. 2017
-Miniopterus_cf_schreibersii,yes,Willoughby et al. 2017
-Miniopterus_magnater,yes,IUCN Red List
-Miniopterus_schreibersii,yes,Willoughby et al. 2017
-Miniopterus_sp,NA,NA
-Mops_condylurus,yes,Willoughby et al. 2017
-Mops_midas,no,IUCN Red List
-Mops_sp,NA,NA
-Myonycteris_sp,NA,NA
-Myonycteris_torquata,no,IUCN Red List
-Myotis_horsfieldii,yes,Willoughby et al. 2017
-Myotis_muricola,yes,IUCN Red List
-Myotis_welwitschii,no,IUCN Red List
-Neoromicia_cf_somalica,no,IUCN Red List
-Nycteris_thebaica,yes,Willoughby et al. 2017
-Nycteris_tragata,yes,IUCN Red List
-Otomops_martiensseni,no,IUCN Red List
-Pipistrellus_coromandra,yes,Willoughby et al. 2017
-Pipistrellus_kuhlii,yes,Willoughby et al. 2017
-Pteropus_alecto,no,Willoughby et al. 2017
-Pteropus_cf_alecto,no,Willoughby et al. 2017
-Pteropus_cf_conspicillatus,no,Willoughby et al. 2017
-Pteropus_cf_lylei,no,Willoughby et al. 2017
-Pteropus_giganteus,no,Willoughby et al. 2017
-Pteropus_lylei,no,Willoughby et al. 2017
-Rhinolophus_acuminatus,yes,IUCN Red List
-Rhinolophus_blasii,yes,Willoughby et al. 2017
-Rhinolophus_cf_alcyone,yes,IUCN Red List
-Rhinolophus_cf_arcuatus,yes,IUCN Red List
-Rhinolophus_cf_creaghi,yes,IUCN Red List
-Rhinolophus_cf_euryale,yes,Willoughby et al. 2017
-Rhinolophus_cf_mehelyi,yes,Willoughby et al. 2017
-Rhinolophus_creaghi,yes,IUCN Red List
-Rhinolophus_euryale,yes,Willoughby et al. 2017
-Rhinolophus_ferrumequinum,yes,Willoughby et al. 2017
-Rhinolophus_lepidus,yes,Willoughby et al. 2017
-Rhinolophus_mehelyi,yes,Willoughby et al. 2017
-Rhinolophus_sinicus,yes,Willoughby et al. 2017
-Rhinolophus_sp,NA,NA
-Rhinolophus_trifoliatus,no,IUCN Red List
-Rhinopoma_hardwickii,yes,IUCN Red List
-Rhinopomatidae,NA,NA
-Rousettus_aegyptiacus,yes,Willoughby et al. 2017
-Rousettus_amplexicaudatus,yes,Willoughby et al. 2017
-Scotophilus_cf_heathii,no,IUCN Red List
-Scotophilus_cf_kuhlii,yes,Willoughby et al. 2017
-Scotophilus_heathii,no,IUCN Red List
-Scotophilus_kuhlii,yes,Willoughby et al. 2017
-Scotophilus_nux,no,IUCN Red List
-Taphozous_longimanus,yes,IUCN Red List
-Taphozous_perforatus,yes,Willoughby et al. 2017
-Taphozous_sp,NA,NA
-Thoopterus_nigrescens,no,IUCN Red List
-Thoopterus_sp,NA,NA
-Tylonycteris_pachypus,no,Willoughby et al. 2017
+scientific_name,cave_roosting,roosting_source,notes
+Acerodon_celebensis,no,IUCN Red List,
+Balionycteris_maculata,no,IUCN Red List,
+Casinycteris_argynnis,no,IUCN Red List,
+Chaerephon_cf_plicatus,yes,Willoughby et al. 2017,treating as C. plicatus
+Chaerephon_cf_pumilus,no,Willoughby et al. 2017,
+Chaerephon_major,no,IUCN Red List,listed under Mops major
+Chaerephon_plicatus,yes,Willoughby et al. 2017,
+Chaerephon_pumilus,no,Willoughby et al. 2017,
+Chaerephon_sp,NA,NA,
+Cheiromeles_torquatus,yes,IUCN Red List,
+Chironax_melanocephalus,yes,IUCN Red List,
+Chiroptera,NA,NA,
+Coleura_afra,yes,IUCN Red List,
+Craseonycteris_thonglongyai,yes,IUCN Red List,
+Cynopterus_brachyotis,yes,Willoughby et al. 2017,
+Cynopterus_horsfieldii,yes,IUCN Red List,
+Cynopterus_minutus,no,IUCN Red List,
+Cynopterus_sp,NA,NA,
+Cynopterus_sphinx,yes,Willoughby et al. 2017,
+Dobsonia_exoleta,yes,IUCN Red List,
+Dyacopterus_spadiceus,yes,IUCN Red List,
+Eidolon_helvum,no,Willoughby et al. 2017,
+Emballonura_monticola,yes,IUCN Red List,
+Eonycteris_cf_spelaea,yes,Willoughby et al. 2017,treating as E. spelaea
+Eonycteris_spelaea,yes,Willoughby et al. 2017,
+Epomophorus_gambianus,no,Willoughby et al. 2017,
+Epomophorus_gambianus_Micropteropus_pusillus_species_complex,no,Willoughby et al. 2017,both species listed as non cave-roosting
+Epomophorus_sp,NA,NA,
+Epomophorus_wahlbergi,no,Willoughby et al. 2017,
+Epomops_buettikoferi,no,IUCN Red List,
+Epomops_franqueti,no,Willoughby et al. 2017,
+Epomops_sp,NA,NA,
+Glauconycteris_argentata,no,Willoughby et al. 2017,
+Glauconycteris_poensis,no,IUCN Red List,
+Glauconycteris_variegata,no,IUCN Red List,
+Glischropus_cf_tylopus,no,IUCN Red List,treating as G. tylopus
+Glischropus_tylopus,no,IUCN Red List,
+Hipposideros_abae,no,IUCN Red List,
+Hipposideros_armiger,yes,IUCN Red List,
+Hipposideros_bicolor,yes,IUCN Red List,
+Hipposideros_caffer,yes,Willoughby et al. 2017,
+Hipposideros_cervinus,yes,IUCN Red List,
+Hipposideros_cf_abae,yes,Willoughby et al. 2017,treating as H. abae
+Hipposideros_cf_bicolor,yes,Willoughby et al. 2017,treating as H. bicolor
+Hipposideros_cf_cervinus,yes,IUCN Red List,treating as H. cervinus
+Hipposideros_cf_diadema,yes,Willoughby et al. 2017,treating as H. diadema
+Hipposideros_cf_ruber,yes,Willoughby et al. 2017,treating as H. ruber
+Hipposideros_cineraceus,yes,IUCN Red List,treating as H. cineraceus
+Hipposideros_commersoni,yes,Willoughby et al. 2017,
+Hipposideros_curtus,yes,IUCN Red List,
+Hipposideros_cyclops,no,IUCN Red List,listed under Doryhina cyclops
+Hipposideros_diadema,yes,Willoughby et al. 2017,
+Hipposideros_dyacorum,yes,IUCN Red List,
+Hipposideros_fuliginosus,no,IUCN Red List,
+Hipposideros_galeritus,yes,IUCN Red List,
+Hipposideros_gigas,yes,IUCN Red List,listed under Macronycteris gigas
+Hipposideros_jonesi,yes,IUCN Red List,
+Hipposideros_larvatus,yes,IUCN Red List,
+Hipposideros_larvatus_grandis_species_complex,yes,IUCN Red List,both species listed as cave-roosting
+Hipposideros_lekaguli,yes,IUCN Red List,
+Hipposideros_lylei,yes,IUCN Red List,
+Hipposideros_ruber,yes,Willoughby et al. 2017,
+Hipposideros_ruber_caffer_species_complex,yes,Willoughby et al. 2017,both species listed as  cave-roosting
+Hipposideros_sp,NA,NA,
+Hypsignathus_monstrosus,no,IUCN Red List,
+Hypsugo_cadornae,yes,IUCN Red List,
+Hypsugo_dolichodon,yes,IUCN Red List,
+Hypsugo_sp,NA,NA,
+Kerivoula_argentata,no,IUCN Red List,
+Kerivoula_cf_intermedia,no,IUCN Red List,treating as K. intermedia
+Kerivoula_cf_lenis,no,IUCN Red List,treating as K. lenis
+Kerivoula_hardwickii,yes,IUCN Red List,
+Kerivoula_intermedia,no,IUCN Red List,
+Kerivoula_papillosa,no,IUCN Red List,
+Kerivoula_pellucida,no,IUCN Red List,
+Lissonycteris_angolensis,yes,IUCN Red List,listed under Myonycteris angolensis
+Lissonycteris_cf_angolensis,yes,IUCN Red List,treating as L. angolensis
+Macroglossus_minimus,no,IUCN Red List,
+Macroglossus_sobrinus,no,IUCN Red List,
+Megaderma_lyra,yes,Willoughby et al. 2017,
+Megaderma_sp,NA,NA,
+Megaderma_spasma,yes,IUCN Red List,
+Megaerops_ecaudatus,no,IUCN Red List,
+Megaerops_niphanae,no,IUCN Red List,
+Megaloglossus_azagnyi,no,IUCN Red List,
+Megaloglossus_sp,NA,NA,
+Megaloglossus_woermanni,no,IUCN Red List,
+Micropteropus_cf_pusillus,no,Willoughby et al. 2017,treating as M. pusillus
+Micropteropus_pusillus,no,Willoughby et al. 2017,
+Miniopterus_australis,yes,IUCN Red List,
+Miniopterus_cf_schreibersii,yes,Willoughby et al. 2017,treating as M. schreibersii
+Miniopterus_maghrebensis,no,IUCN Red List,
+Miniopterus_magnater,yes,IUCN Red List,
+Miniopterus_medius,yes,IUCN Red List,
+Miniopterus_nimbae,NA,NA,
+Miniopterus_paululus,yes,IUCN Red List,
+Miniopterus_pusillus,yes,Willoughby et al. 2017,
+Miniopterus_schreibersii,yes,Willoughby et al. 2017,
+Miniopterus_sp,NA,NA,
+Molossidae,NA,NA,
+Mops_brachypterus,no,IUCN Red List,
+Mops_cf_nanulus,no,IUCN Red List,treating as M. nanulus
+Mops_condylurus,yes,Willoughby et al. 2017,
+Mops_midas,no,IUCN Red List,
+Mops_nanulus,no,IUCN Red List,
+Mops_sp,NA,NA,
+Mops_thersites,no,IUCN Red List,
+Murina_cf_suilla,no,IUCN Red List,treating as M. suilla
+Murina_cyclotis,yes,IUCN Red List,
+Murina_suilla,no,IUCN Red List,
+Myonycteris_cf_torquata,no,IUCN Red List,treating as M. torquata
+Myonycteris_leptodon,no,IUCN Red List,
+Myonycteris_sp,NA,NA,
+Myonycteris_torquata,no,IUCN Red List,
+Myotis_bocagii,no,IUCN Red List,
+Myotis_cf_horsfieldii,yes,Willoughby et al. 2017,treating as M. horsfieldii
+Myotis_horsfieldii,yes,Willoughby et al. 2017,
+Myotis_muricola,yes,IUCN Red List,
+Myotis_ridleyi,yes,IUCN Red List,
+Myotis_rosseti,no,IUCN Red List,
+Myotis_siligorensis,yes,IUCN Red List,
+Myotis_welwitschii,no,IUCN Red List,
+Nanonycteris_veldkampii,no,IUCN Red List,
+Neopteryx_frosti,no,IUCN Red List,
+Neoromicia_brunnea,no,IUCN Red List,listed under Pseudoromicia brunnea
+Neoromicia_cf_guineensis,no,IUCN Red List,treating as N. guineensis
+Neoromicia_cf_somalica,no,IUCN Red List,treating as N. somalica
+Neoromicia_isabella,no,IUCN Red List,listed under Pseudoromicia isabella
+Neoromicia_nana,no,IUCN Red List,listed under Afronycteris nanus
+Neoromicia_rendalli,no,IUCN Red List,listed under Pseudoromicia rendalli
+Neoromicia_roseveari,no,IUCN Red List,listed under Pseudoromicia roseveari
+Neoromicia_somalica,no,IUCN Red List,
+Neoromicia_tenuipinnis,no,IUCN Red List,listed under Pseudoromicia tenuipinnis
+Nycteridae,NA,NA,
+Nycteris_arge,no,IUCN Red List,
+Nycteris_cf_macrotis,no,IUCN Red List,treating as N. macrotis
+Nycteris_grandis,no,IUCN Red List,
+Nycteris_hispida,no,IUCN Red List,
+Nycteris_sp,NA,NA,
+Nycteris_thebaica,yes,Willoughby et al. 2017,
+Nycteris_tragata,yes,IUCN Red List,
+Nyctimene_cephalotes,no,IUCN Red List,
+Otomops_martiensseni,no,IUCN Red List,
+Penthetor_lucasi,yes,IUCN Red List,
+Phoniscus_jagorii,no,IUCN Red List,
+Pipistrellus_cf_coromandra,yes,Willoughby et al. 2017,treating as P. coromandra
+Pipistrellus_cf_nanulus,no,IUCN Red List,treating as P. nanulus
+Pipistrellus_coromandra,yes,Willoughby et al. 2017,
+Pipistrellus_inexspectatus,no,IUCN Red List,
+Pipistrellus_javanicus,yes,IUCN Red List,
+Pipistrellus_kuhlii,yes,Willoughby et al. 2017,
+Pipistrellus_nanulus,no,IUCN Red List,
+Pipistrellus_paterculus,no,IUCN Red List,
+Pipistrellus_sp,NA,NA,
+Plerotes_anchietae,no,IUCN Red List,
+Pteropus_alecto,no,Willoughby et al. 2017,
+Pteropus_cf_alecto,no,Willoughby et al. 2017,treating as P. alecto
+Pteropus_cf_conspicillatus,no,Willoughby et al. 2017,treating as P. conspicillatus
+Pteropus_cf_lylei,no,Willoughby et al. 2017,treating as P. lylei
+Pteropus_giganteus,no,Willoughby et al. 2017,
+Pteropus_hypomelanus,no,Willoughby et al. 2017,
+Pteropus_lylei,no,Willoughby et al. 2017,
+Pteropus_pumilus,no,IUCN Red List,
+Rhinolophus_acuminatus,yes,IUCN Red List,
+Rhinolophus_affinis,yes,Willoughby et al. 2017,
+Rhinolophus_alcyone,yes,IUCN Red List,
+Rhinolophus_blasii,yes,Willoughby et al. 2017,
+Rhinolophus_cf_alcyone,yes,IUCN Red List,treating as R. alcyone
+Rhinolophus_cf_arcuatus,yes,IUCN Red List,treating as R. arctuatus
+Rhinolophus_cf_borneensis,yes,IUCN Red List,treating as R. borneensis
+Rhinolophus_cf_creaghi,yes,IUCN Red List,treating as  R. creaghi
+Rhinolophus_cf_euryale,yes,Willoughby et al. 2017,treating as R. euryale
+Rhinolophus_cf_mehelyi,yes,Willoughby et al. 2017,treating as R. mehelyi
+Rhinolophus_clivosus,yes,IUCN Red List,
+Rhinolophus_creaghi,yes,IUCN Red List,
+Rhinolophus_denti,yes,IUCN Red List,
+Rhinolophus_eloquens,yes,Willoughby et al. 2017,
+Rhinolophus_euryale,yes,Willoughby et al. 2017,
+Rhinolophus_ferrumequinum,yes,Willoughby et al. 2017,
+Rhinolophus_fumigatus,yes,IUCN Red List,
+Rhinolophus_landeri,yes,IUCN Red List,
+Rhinolophus_lepidus,yes,Willoughby et al. 2017,
+Rhinolophus_luctus,yes,IUCN Red List,
+Rhinolophus_mehelyi,yes,Willoughby et al. 2017,
+Rhinolophus_philippinensis,yes,IUCN Red List,
+Rhinolophus_pusillus,yes,Willoughby et al. 2017,
+Rhinolophus_robinsoni,no,IUCN Red List,
+Rhinolophus_sedulus,yes,IUCN Red List,
+Rhinolophus_shortridgei,no,IUCN Red List,
+Rhinolophus_sinicus,yes,Willoughby et al. 2017,
+Rhinolophus_sp,NA,NA,
+Rhinolophus_stheno,no,IUCN Red List,
+Rhinolophus_trifoliatus,no,IUCN Red List,
+Rhinopoma_hardwickii,yes,IUCN Red List,
+Rhinopoma_microphyllum,yes,IUCN Red List,
+Rhinopomatidae,NA,NA,
+Rousettus_aegyptiacus,yes,Willoughby et al. 2017,
+Rousettus_amplexicaudatus,yes,Willoughby et al. 2017,
+Rousettus_cf_leschenaultii,yes,Willoughby et al. 2017,treating as R. leschenaultii
+Rousettus_lanosus,yes,IUCN Red List,listed under Stenonycteris lanosa
+Rousettus_leschenaultii,yes,Willoughby et al. 2017,
+Rousettus_sp,NA,NA,
+Saccolaimus_saccolaimus,yes,Willoughby et al. 2017,
+Scotoecus_albofuscus,no,IUCN Red List,
+Scotonycteris_zenkeri,no,IUCN Red List,
+Scotophilus_cf_heathii,no,IUCN Red List,treating as S. heathii 
+Scotophilus_cf_kuhlii,yes,Willoughby et al. 2017,treating as S. kuhlii
+Scotophilus_dinganii,no,IUCN Red List,
+Scotophilus_heathii,no,IUCN Red List,
+Scotophilus_kuhlii,yes,Willoughby et al. 2017,
+Scotophilus_leucogaster,no,IUCN Red List,
+Scotophilus_nux,no,IUCN Red List,
+Scotophilus_sp,NA,NA,
+Scotophilus_viridis,no,IUCN Red List,
+Styloctenium_wallacei,no,IUCN Red List,
+Tadarida_sp,NA,NA,
+Taphozous_longimanus,yes,IUCN Red List,
+Taphozous_mauritianus,no,IUCN Red List,
+Taphozous_melanopogon,yes,Willoughby et al. 2017,
+Taphozous_perforatus,yes,Willoughby et al. 2017,
+Taphozous_sp,NA,NA,
+Taphozous_theobaldi,yes,Willoughby et al. 2017,
+Thoopterus_nigrescens,no,IUCN Red List,
+Thoopterus_sp,NA,NA,
+Tylonycteris_cf_pachypus,no,Willoughby et al. 2017,treating as T. pachypus
+Tylonycteris_pachypus,no,Willoughby et al. 2017,
+Tylonycteris_robustula,no,IUCN Red List,
+Vespertilionidae,NA,NA,
